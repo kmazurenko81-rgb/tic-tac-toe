@@ -247,9 +247,9 @@ classDiagram
         -IGameRules rules
         -IPlayer humanPlayer
         -IPlayer aiPlayer
-        -IGameIO gameIO
-        +GameController(board, rules, humanPlayer, aiPlayer, gameIO)
-        +play()
+        -IGameIO io
+        +GameController(board, rules, humanPlayer, aiPlayer, io)
+        +start()
     }
 
     class IGameBoard {
