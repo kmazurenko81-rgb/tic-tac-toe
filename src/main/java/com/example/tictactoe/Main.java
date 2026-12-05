@@ -5,11 +5,7 @@ import com.example.tictactoe.interfaces.IGameIO;
 import com.example.tictactoe.interfaces.IGameRules;
 import com.example.tictactoe.interfaces.IPlayer;
 import com.example.tictactoe.model.Mark;
-import com.example.tictactoe.service.AIPlayer;
-import com.example.tictactoe.service.ConsoleGameIO;
-import com.example.tictactoe.service.GameBoard;
-import com.example.tictactoe.service.GameRules;
-import com.example.tictactoe.service.HumanPlayer;
+import com.example.tictactoe.service.*;
 
 public class Main {
     public static void main(String[] args) {
